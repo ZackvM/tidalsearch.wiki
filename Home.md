@@ -5,7 +5,7 @@ This Wiki provides information about the CHTN's Transient Inventory Federated Da
 To run this application:
 1. set up a standard LAMP Server ([Documentation here](https://github.com/ZackvM/tidalsearch/wiki/how-to-lamp-server-setup)).
 2. set up the data source ([Documentation here](https://github.com/ZackvM/tidalsearch/wiki/how-to-database-setup)).
-3. copy the code from the repository ([Codebase here](https://github.com/ZackvM/tidalsearch)).
+3. copy the code from the repository ([Codebase here](https://github.com/ZackvM/tidalsearch)).  Using the Z-Simplified PHP Framework ([Directory Structure here](https://github.com/ZackvM/tidalsearch/wiki/directory-structure-for-the-code))
 4. update the security files in the dataconn folders (see the directory structure discussion). 
 
 The development site can be found [here](https://dev.chtn.science) (https://dev.chtn.science)

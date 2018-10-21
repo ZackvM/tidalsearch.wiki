@@ -9,4 +9,4 @@ _**Tidal Search's goals were to**_:
 4. properly built webservice are standard within the (computer programming) industry as a method to expose data to the public while protecting the datasource from intrusion. 
 5. Since webservices are just webpages that computers read and therefore are accessible over the same infrastructure as other web based entities (http/80,443) no new infrastructure would need to be built. 
 6. The webservices are standardized in JSON format therefore the programming language to consume the dataset can be agnostic.  Presently, Tidal Search is written in PHP (The inidividual webservices can be generated in any language the hosting division necessary).    
-
+7. The CHTN user interface takes care of notifying the data progenitor of any requests made of the system.  However, a reverse webservice to write back data to an individual division could have been used instead.

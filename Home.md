@@ -12,3 +12,4 @@ The development site can be found [here](https://dev.chtn.science) (https://dev.
 
 The main production site can be found [here](https://chtn.science) (https://chtn.science)
 
+**NOTE**:  I actively use this repository not only for repository releases but to keep multiple development environments up-to-date with each other.  Please check back often if you are using this code base!

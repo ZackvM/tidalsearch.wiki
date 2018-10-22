@@ -81,7 +81,16 @@ A server was provisioned within the DigitalOcean NY Datacenter Network.  After t
 
       +--- /srv/tidal/devapp/objects/icons
 
-     
+2.  Setup MySQL database
+  - Change root password (run mysql_secure_installation - if installed on server)
+  - Create account for application to use (register it in the dataconn folders).  Grant SELECT/UPDATE/INSERT only - except on the Key Table - allow Delete on THIS table only. 
+
+3. Enable SSL
+  -  run the certbot (if installed on the image).  certbot is for the letsencrypt SSL certificate.  Follow instructions and redirect ALL traffic at port 443 and the HTTPS
+
+4. Upload PHP code from repository
+
+    
   
 
 

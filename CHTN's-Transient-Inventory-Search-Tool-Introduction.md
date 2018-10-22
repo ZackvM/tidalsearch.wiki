@@ -1,5 +1,7 @@
 ## CHTN Transient Inventory Search Application 
 
+**NOTE**:  I actively use this repository not only for repository releases but to keep multiple development environments up-to-date with each other.  Please check back often if you are using this code base!
+
 Cooperative Human Tissue Network (CHTN) is a NCI-sponsored prospective human tissue procurement program. Six separate institutions procure, store and disperse requested human biospecimens to the research community. In addition to investigator directed prospective collection, each institution maintains a transient inventory that is available to researchers. Each institution stores their specimens and annotated data locally. The project goal was to design a transient inventory search tool that accessed multiple disparate databases through a single user interface (web-based and/or mobile platform).  This is the Wiki and git code repository for that project (Tidal Search).  
 
 _**Tidal Search's goals were to**_: 
